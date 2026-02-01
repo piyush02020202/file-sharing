@@ -1,0 +1,35 @@
+{
+  "name": "blockchain-cloud-file-sharing",
+  "version": "1.0.0",
+  "description": "Decentralized cloud file sharing system using blockchain (Ethereum) and IPFS",
+  "main": "backend/server.js",
+  "scripts": {
+    "backend:install": "cd backend && npm install",
+    "backend:dev": "cd backend && npm run dev",
+    "backend:build": "cd backend && npm run build",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:dev": "cd frontend && npm start",
+    "frontend:build": "cd frontend && npm run build",
+    "contracts:compile": "cd contracts && npx hardhat compile",
+    "contracts:test": "cd contracts && npx hardhat test",
+    "contracts:deploy": "cd contracts && npx hardhat run scripts/deploy.js --network localhost",
+    "install:all": "npm install && npm run backend:install && npm run frontend:install",
+    "setup": "npm install && npm run backend:install && npm run frontend:install && npm run contracts:compile"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "ipfs",
+    "file-sharing",
+    "decentralized"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3"
+  }
+}
